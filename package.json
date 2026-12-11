@@ -1,0 +1,1 @@
+{ "name": "techfest-3d", "version": "1.0.0", "description": "Interactive 3D Techfest website with a registration API", "main": "server.js", "scripts": { "start": "node server.js" }, "license": "MIT" }
